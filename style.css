@@ -1,0 +1,59 @@
+body{
+    overflow-x: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.nav{
+    background-color: #3E2723;
+}
+.nav-btn{
+    color: #f7e1bb;
+}
+.logo{
+    color: white;
+    text-decoration: underline double rgb(243, 200, 143);
+}
+.cater{
+    color: #3E2723;
+    border: 2px solid #3E2723;
+    border-radius: 18px;
+    padding: 5px 8px;
+}
+.cater:hover{
+    color: white;
+    background-color: #3E2723;
+    border: none;
+}
+.drink{
+    font-size: 30px;
+    text-align: center;
+    color: #6c4e48;
+    
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+.card{
+    border: 2px solid #3E2723;
+   border-radius: 15px;
+ transition: all 3s;
+}
+.card:hover{
+    transform: scale(1.1);
+}
+.order{
+    background-color: #3E2723;
+    color: #f7e1bb;
+    padding: 5px 8px;
+    border-radius: 15px;
+}
+.order:hover{
+    background-color: #f7e1bb;
+    color: #3E2723;
+    border: 1px solid #3E2723;
+}
+.foot{
+    background-color: #3E2723;
+    color: white;
+}
+.list{
+    color: white;
+}

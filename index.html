@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>    
+    <title>Document</title>
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+    <!--Navbar-->
+<nav class="bg-neutral-primary relative w-full z-20 top-0 start-0 border-b border-default nav">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto">
+    <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img src="./images/image-removebg-preview (21).png" class="w-30" alt="Flowbite Logo" />
+        <span class="self-center text-xl text-heading font-semibold whitespace-nowrap logo">Velvet Sip</span>
+    </a>
+    <button data-collapse-toggle="navbar-default" type="button" class="text-white inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-default" aria-expanded="false">
+        <span class="sr-only">Open main menu</span>
+        <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
+    </button>
+    <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+      <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-neutral-primary">
+        <li>
+          <a href="#" class="block py-2 px-3 text-white bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0 nav-btn" aria-current="page">Home</a>
+        </li>
+        <li>
+          <a href="#" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparen nav-btn">Catering</a>
+        </li>
+        <li>
+          <a href="#" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent nav-btn">Contact us</a>
+        </li>
+        <li>
+          <a href="#" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent nav-btn">Our Location</a>
+        </li>
+        <li>
+          <a href="#" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent nav-btn">Submit Feedback</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div>
+  <img src="./images/dis.jpg" class="h-120 w-1900">
+</div>
+<header class="text-gray-600 body-font">
+  <div class="container mx-auto flex flex-wrap p-5 flex-col md:flex-row items-center">
+     <nav class="md:ml-auto md:mr-auto flex flex-wrap items-center text-base justify-center">
+      <a class="mr-5 hover:text-gray-900 cater" href="#juices">Drinks / Juices Section</a>
+      <a class="mr-5 hover:text-gray-900 cater" href="#food">Food Section</a>
+      <a class="mr-5 hover:text-gray-900 cater" href="#dessert">Desserts Section</a>
+
+    </nav>
+    </div>
+</header>
+<section class="text-gray-600 body-font">
+  <div class="container px-5 py-24 mx-auto">
+          <h1 class="drink" id="juices">Drinks / Juices Section</h1>
+    <div class="flex flex-wrap -m-4 gap-10 relative top-20 left-20">
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-50 relative left-10 block" src="./images/choco.png">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Chocolate Milk</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Hot Chocolate</h2>
+          <p class="mt-1 text-red-500">$16.00</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-50 block relative left-10" src="./images/coffee.png">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Coffee</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Iced Latte</h2>
+          <p class="mt-1 text-red-500">$21.15</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-200 h-45 block" src="./images/greenT.png">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Tea</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Green Tea</h2>
+          <p class="mt-1 text-red-500">$12.00</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-150 block relative left-10" src="./images/bobaT.png">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Tea</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Boba Tea</h2>
+          <p class="mt-1 text-red-500">$18.40</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-30 block relative left-15" src="./images/mango.png">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Smoothie</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Mango Smoothie</h2>
+          <p class="mt-1 text-red-500">$16.00</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center block w-30 h-50 block relative left-15" src="./images/oreo.png">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Milkshake</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Oreo Milkshake</h2>
+          <p class="mt-1 text-red-500">$21.15</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center  w-40 relative left-10  h-full block" src="./images/strawberry.png">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Smoothie</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Strawberry Smoothie</h2>
+          <p class="mt-1 text-red-500">$12.00</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-40 relative left-10 h-full block" src="./images/bb.png">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Milkshake</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Blueberry Milkshake</h2>
+          <p class="mt-1 text-red-500">$18.40</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+        <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-40 relative left-15 h-full block" src="./images/orange.png">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Juice</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Orange Juice</h2>
+          <p class="mt-1 text-red-500">$18.40</p>
+              <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="text-gray-600 body-font" id="food">
+  <div class="container px-5 py-24 mx-auto">
+          <h1 class="drink" id="juices">Food Section</h1>
+    <div class="flex flex-wrap -m-4 gap-10 relative top-20 left-20">
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-40 relative left-10 block" src="./images/burger.jpeg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Burger</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Beef Burger</h2>
+          <p class="mt-1 text-red-500">$16.00</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-50 block relative left-10" src="./images/cheese hot dog.jpeg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Hot dog</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Chiken Cheesy Sticks</h2>
+          <p class="mt-1 text-red-500">$21.15</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-200 h-45 block" src="./images/cheeseballs.jpeg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Cheesy</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Cream Cheesy Balls</h2>
+          <p class="mt-1 text-red-500">$12.00</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-150 block relative left-10" src="./images/fries.jpeg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Fries</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Spicy Fries</h2>
+          <p class="mt-1 text-red-500">$18.40</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-50 block relative left-15" src="./images/hotpot.jpeg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">hotpot</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Spicy Korean Hotpot</h2>
+          <p class="mt-1 text-red-500">$16.00</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center block w-40 block relative left-15" src="./images/lasagna.jpeg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Chicken Cheese</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Lasagna</h2>
+          <p class="mt-1 text-red-500">$21.15</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center  w-40 relative left-10  h-full block" src="./images/nachos.jpeg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Loaded Chips</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Loaded Cheese Nachos</h2>
+          <p class="mt-1 text-red-500">$12.00</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-40 relative left-10 h-full block" src="./images/pizza.jpeg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Pizza</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Vegetable Pizza</h2>
+          <p class="mt-1 text-red-500">$18.40</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+        <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-40 relative left-15 h-full block" src="./images/pizzafries.jpeg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Loaded Fries</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Pizza Fries</h2>
+          <p class="mt-1 text-red-500">$18.40</p>
+              <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="text-gray-600 body-font" id="dessert">
+  <div class="container px-5 py-24 mx-auto">
+          <h1 class="drink" id="juices">Desserts Section</h1>
+    <div class="flex flex-wrap -m-4 gap-10 relative top-20 left-20">
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-40 relative left-10 block" src="./images/bb cake.jpeg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Cake</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Blueberry Cheese Cake</h2>
+          <p class="mt-1 text-red-500">$16.00</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-50 block relative left-10" src="./images/chocolate cake.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Cake</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Chocolate Cake</h2>
+          <p class="mt-1 text-red-500">$21.15</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-200 h-45 block" src="./images/chocolate coat starberry.jpeg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Strawberry</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Chocolate Coated Strawberries</h2>
+          <p class="mt-1 text-red-500">$12.00</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-150 block relative left-10" src="./images/cookies.jpeg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Cookies</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Choco Chip Cookies</h2>
+          <p class="mt-1 text-red-500">$18.40</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-50 block relative left-15" src="./images/donuts.jpeg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Donuts</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Donuts</h2>
+          <p class="mt-1 text-red-500">$16.00</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center block w-40 block relative left-15" src="./images/Icecream.jpeg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Icecream</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Chocolate Icecream</h2>
+          <p class="mt-1 text-red-500">$21.15</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center  w-40 relative left-10  h-full block" src="./images/waffles.jpeg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Waffles</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Waffles</h2>
+          <p class="mt-1 text-red-500">$12.00</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-40 relative left-10 h-full block" src="./images/macrons.jpeg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Macrons</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Macron</h2>
+          <p class="mt-1 text-red-500">$18.40</p>
+          <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+        <div class="lg:w-1/4 md:w-1/2 p-4 w-full card">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-40 relative left-15 h-full block" src="./images/Kunafa.jpeg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Pistachio</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Pistachio Crispy Kunafa</h2>
+          <p class="mt-1 text-red-500">$18.40</p>
+              <button class="flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded order">Order Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="text-gray-600 body-font foot relative top-20">
+  <div class="container px-5 py-24 mx-auto flex md:items-center lg:items-start md:flex-row md:flex-nowrap flex-wrap flex-col">
+    <div class="w-64 flex-shrink-0 md:mx-0 mx-auto text-center md:text-left">
+         <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img src="./images/image-removebg-preview (21).png" class="w-30" alt="Flowbite Logo" />
+        <span class="self-center text-xl text-heading font-semibold whitespace-nowrap">Velvet Sip</span>
+    </a>
+      <p class="mt-2 text-sm text-white">Air plant banjo lyft occupy retro adaptogen indego</p>
+    </div>
+    <div class="flex-grow flex flex-wrap md:pl-20 -mb-10 md:mt-0 mt-10 md:text-left text-center">
+      <div class="lg:w-1/4 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-white tracking-widest text-sm mb-3">Information</h2>
+        <nav class="list-none mb-10">
+          <li>
+            <a class="list">Catering</a>
+          </li>
+          <li class="list">
+            <a class="list">Our Location</a>
+          </li>
+          <li>
+            <a class="list">Contact Us</a>
+          </li>
+          <li>
+            <a class="list">Feedback</a>
+          </li>
+        </nav>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3 list">For oderings</h2>
+        <nav class="list-none mb-10">
+          <li >
+            <a class="list">Drinks Section</a>
+          </li>
+          <li>
+            <a class="list">Food Section</a>
+          </li>
+          <li>
+            <a class="list">Desserts Section</a>
+          </li>
+         
+        </nav>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3 list">About Us</h2>
+        <nav class="list-none mb-10">
+          <li>
+            <a class="list">4.5 ratings</a>
+          </li>
+          <li>
+            <a class="list">Our Number: +123</a>
+          </li>
+          
+        </nav>
+      </div>
+     
+  </div>
+</footer>
+</body>
+</html>
